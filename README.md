@@ -3,7 +3,7 @@
   <img src="art/proton-light.svg" width="100%" alt="Three cartoon quarks joined by springy gluons, inside a ring with one spoke for each day of the past year. Beside it: Calm. Positive. Hasn't decayed yet.">
 </picture>
 
-<sub>Each spoke is one day of my contributions over the past year. [A small script](scripts/draw.mjs) redraws it every night.</sub>
+<sub>Each spoke is one day of my contributions over the past year.</sub>
 
 <picture>
   <source media="(max-width: 600px)" srcset="art/stats-phone.svg">

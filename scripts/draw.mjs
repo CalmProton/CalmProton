@@ -396,7 +396,7 @@ const { user, merged, years } = await github();
 const past = user.past.contributionCalendar;
 const days = daysOf(past).slice(-DAYS);
 const today = days.at(-1).date;
-// An empty year means the request went wrong. Keep yesterday's drawing.
+// An empty year means the request went wrong. Keep the last drawing.
 if (!days.some((d) => d.count > 0)) throw new Error("Calendar came back empty");
 
 const streak = streaks(years.flatMap(daysOf).filter((d) => d.date <= today));
